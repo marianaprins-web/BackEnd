@@ -1,0 +1,33 @@
+{
+  "nome": "Carloteos",
+  "classe": "Mago",
+  "level": 1
+}
+
+{
+  "titulo": "Matar o monstro do Lago Encantando",
+  "concluida": true,
+  "reconspensa_extra": null
+}
+
+{
+  "moeda_ouro":300,
+  "itens":["Poção","Arco","Tocha"]
+}
+
+{
+  "moeda_ouro":300,
+  "itens":["Poção","Arco","Tocha"]
+}
+
+{
+  "especie": "Dragão Vermelho",
+  "velocidade": 10,
+  "status_voo":{"pode_voar": true, "stamina_maxima": 100}
+}
+
+[
+  {"nome": "Espada", "preco":100},
+  {"nome": "Escudo", "preco": 95}
+]
+
